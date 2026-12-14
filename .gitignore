@@ -6,7 +6,6 @@ frontend/node_modules/
 # Environment variables and secrets
 .env
 .env.*
-!.env.example
 
 # Build files
 dist/
