@@ -37,7 +37,7 @@ function Navbar() {
     <aside className="sidebar">
       <NavLink className="brand" to="/dashboard" aria-label="Account home">
         <LogoMark />
-        <span>SecureAccess</span>
+        <span>Niceee</span>
       </NavLink>
       <nav className="side-nav" aria-label="Main navigation">
         <NavLink to="/dashboard" className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`}>

@@ -66,18 +66,17 @@ function Register() {
     <main className="auth-page">
       <section className="auth-layout register-layout" aria-labelledby="register-title">
         <div className="auth-aside">
-          <Link className="auth-brand" to="/login"><LogoMark /> <span>SecureAccess</span></Link>
+          <Link className="auth-brand" to="/login"><LogoMark /> <span>Niceee</span></Link>
           <div className="auth-aside-copy">
             <h2>Create Account</h2>
-            <p>Join us and get started!</p>
+            <p>Join us and get started<br />on your journey.</p>
           </div>
           <div className="aside-orbit aside-orbit-one" />
           <div className="aside-orbit aside-orbit-two" />
         </div>
         <div className="auth-form-panel register-form-panel">
           <div className="auth-heading">
-            <h1 id="register-title">Register</h1>
-            <p>Fill in the details below to create your account.</p>
+            <h1 id="register-title">Get Started!</h1>
           </div>
           {error && <div className="form-error" role="alert">{error}</div>}
           <form className="auth-form" onSubmit={handleSubmit}>
@@ -89,12 +88,12 @@ function Register() {
             </div>
             <FormField label="Username" name="username" value={form.username} onChange={updateField}
               autoComplete="username" maxLength={50} placeholder="Username" icon="user" />
+            <FormField label="Address" name="address" value={form.address} onChange={updateField}
+              autoComplete="street-address" maxLength={255} placeholder="Address" />
             <PasswordField label="Password" name="password" value={form.password} onChange={updateField}
               autoComplete="new-password" placeholder="Password" />
             <PasswordField label="Confirm password" name="confirmPassword" value={form.confirmPassword}
               onChange={updateField} autoComplete="new-password" placeholder="Confirm password" />
-            <FormField label="Address" name="address" value={form.address} onChange={updateField}
-              autoComplete="street-address" maxLength={255} placeholder="Address" />
             <button className="primary-button" type="submit" disabled={submitting}>
               {submitting ? 'Creating account…' : 'Register'}
             </button>

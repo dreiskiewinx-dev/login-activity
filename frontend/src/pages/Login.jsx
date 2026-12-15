@@ -47,18 +47,17 @@ function Login() {
     <main className="auth-page">
       <section className="auth-layout" aria-labelledby="login-title">
         <div className="auth-aside">
-          <Link className="auth-brand" to="/login"><LogoMark /> <span>SecureAccess</span></Link>
+          <Link className="auth-brand" to="/login"><LogoMark /> <span>Niceee</span></Link>
           <div className="auth-aside-copy">
-            <h2>Login</h2>
-            <p>Welcome back!<br />Sign in to continue.</p>
+            <h2>Streamline your work, all in one place.</h2>
+            <p>Log in to access your dashboard<br />and manage your tasks.</p>
           </div>
           <div className="aside-orbit aside-orbit-one" />
           <div className="aside-orbit aside-orbit-two" />
         </div>
         <div className="auth-form-panel">
           <div className="auth-heading">
-            <h1 id="login-title">Sign In</h1>
-            <p>Enter your credentials to access your account.</p>
+            <h1 id="login-title">Welcome Back!</h1>
           </div>
           {location.state?.message && <div className="success-message" role="status">{location.state.message}</div>}
           {location.state?.error && <div className="form-error" role="alert">{location.state.error}</div>}
